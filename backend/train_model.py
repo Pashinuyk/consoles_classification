@@ -31,6 +31,7 @@ def train():
     )
 
     model = RandomForestClassifier(n_estimators=100, random_state=42)
+    print(f"Критерий разбиения: {model.criterion}")
     model.fit(features_train, target_train)
 
     predictions = model.predict(features_test)
